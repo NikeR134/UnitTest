@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ru.netology.MainTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-08T06:09:55.993Z" hostname="DESKTOP-IORVT6D" time="0.217">
+  <properties/>
+  <testcase name="testListToJson()" classname="ru.netology.MainTest" time="0.172"/>
+  <testcase name="testWriteString()" classname="ru.netology.MainTest" time="0.007"/>
+  <testcase name="testEmployee()" classname="ru.netology.MainTest" time="0.004"/>
+  <system-out><![CDATA[JSON successfully written to file: test.json
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
