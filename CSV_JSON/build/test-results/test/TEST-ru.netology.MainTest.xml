@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="ru.netology.MainTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-07-08T06:09:55.993Z" hostname="DESKTOP-IORVT6D" time="0.217">
+<testsuite name="ru.netology.MainTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-07-12T09:47:58.344Z" hostname="DESKTOP-IORVT6D" time="0.618">
   <properties/>
-  <testcase name="testListToJson()" classname="ru.netology.MainTest" time="0.172"/>
-  <testcase name="testWriteString()" classname="ru.netology.MainTest" time="0.007"/>
-  <testcase name="testEmployee()" classname="ru.netology.MainTest" time="0.004"/>
-  <system-out><![CDATA[JSON successfully written to file: test.json
+  <testcase name="listToJson()" classname="ru.netology.MainTest" time="0.158"/>
+  <testcase name="parseCSV()" classname="ru.netology.MainTest" time="0.223"/>
+  <testcase name="parseXML()" classname="ru.netology.MainTest" time="0.176"/>
+  <testcase name="writeString()" classname="ru.netology.MainTest" time="0.026"/>
+  <system-out><![CDATA[Parsed 2 employees from XML
+JSON successfully written to file: test_write.json
 ]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>
